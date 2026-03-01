@@ -1,0 +1,27 @@
+/* Universal selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Attribute selector */
+input[type="text"] {
+    border: 2px solid blue;
+    padding: 8px;
+}
+
+a[target="_blank"] {
+    color: red;
+}
+
+/* Descendant selector (space) */
+div p {
+    color: green;
+}
+
+/* Child selector ( > ) */
+ul > li {
+    list-style-type: square;
+    color: purple;
+}

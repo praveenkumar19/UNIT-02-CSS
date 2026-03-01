@@ -1,0 +1,65 @@
+/* ===================== */
+/* 1. GRID CONTAINER */
+/* ===================== */
+
+.grid-container {
+    display: grid;                 /* makes grid layout */
+    background-color: lightgray;
+    padding: 20px;
+}
+
+
+/* ===================== */
+/* 2. GRID COLUMNS */
+/* ===================== */
+
+.grid-columns {
+    display: grid;
+    grid-template-columns: 200px 200px 200px;   /* 3 fixed columns */
+    gap: 10px;
+}
+
+/* Using fractions (responsive columns) */
+.grid-fr {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;  /* flexible columns */
+    gap: 15px;
+}
+
+
+/* ===================== */
+/* 3. GRID ROWS */
+/* ===================== */
+
+.grid-rows {
+    display: grid;
+    grid-template-rows: 100px 150px 100px;  /* 3 rows */
+    gap: 10px;
+}
+
+
+/* ===================== */
+/* 4. GRID GAP */
+/* ===================== */
+
+.grid-gap {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 20px;
+    column-gap: 10px;
+}
+
+/* Modern shorthand */
+.grid-gap-modern {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;   /* row + column gap */
+}
+
+
+/* Example Grid Item */
+.grid-item {
+    background-color: orange;
+    padding: 20px;
+    text-align: center;
+}

@@ -1,0 +1,82 @@
+/* ===================== */
+/* 1. FLEX CONTAINER */
+/* ===================== */
+
+.flex-container {
+    display: flex;              /* makes it flex */
+    background-color: lightgray;
+    padding: 10px;
+}
+
+
+/* ===================== */
+/* 2. FLEX DIRECTION */
+/* ===================== */
+
+/* Row (default) */
+.flex-row {
+    display: flex;
+    flex-direction: row;
+}
+
+/* Row Reverse */
+.flex-row-reverse {
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+/* Column */
+.flex-column {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Column Reverse */
+.flex-column-reverse {
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+
+/* ===================== */
+/* 3. JUSTIFY-CONTENT */
+/* ===================== */
+
+.justify-start {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.justify-center {
+    display: flex;
+    justify-content: center;
+}
+
+.justify-end {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.justify-between {
+    display: flex;
+    justify-content: space-between;
+}
+
+.justify-around {
+    display: flex;
+    justify-content: space-around;
+}
+
+.justify-evenly {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+/* Example flex items */
+.flex-item {
+    width: 80px;
+    height: 80px;
+    background-color: orange;
+    margin: 5px;
+}

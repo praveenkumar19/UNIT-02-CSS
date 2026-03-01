@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors Example</title>
+    <link rel="stylesheet" href="selectors-basic.css">
+
+    <style>
+        /* Element selector */
+        p {
+            color: blue;
+            font-size: 16px;
+        }
+
+        /* Class selector */
+        .box {
+            border: 2px solid black;
+            padding: 10px;
+        }
+
+        /* ID selector */
+        #main {
+            background-color: lightgray;
+            padding: 20px;
+        }
+
+        /* Grouping selector */
+        h1, h2, p {
+            font-family: Arial, sans-serif;
+            color: darkgreen;
+        }
+    </style>
+
+</head>
+<body>
+
+    <div id="main">
+        <h1>Main Heading</h1>
+        <h2>Sub Heading</h2>
+
+        <p>This is a paragraph inside the main div.</p>
+
+        <div class="box">
+            <p>This paragraph is inside a box class.</p>
+        </div>
+    </div>
+
+</body>
+</html>

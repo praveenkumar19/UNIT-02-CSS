@@ -1,0 +1,58 @@
+/* ===================== */
+/* 1. SVG ICON STYLING */
+/* ===================== */
+
+/* Inline SVG */
+.svg-icon {
+    width: 40px;
+    height: 40px;
+    fill: blue;          /* Change icon color */
+}
+
+/* On Hover */
+.svg-icon:hover {
+    fill: red;
+    transform: scale(1.1);
+    transition: 0.3s ease;
+}
+
+
+/* ===================== */
+/* 2. IMAGE RESPONSIVENESS */
+/* ===================== */
+
+/* Responsive Image */
+.responsive-img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Full Width Image */
+.full-img {
+    width: 100%;
+    height: auto;
+}
+
+/* Object Fit Example */
+.image-cover {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;   /* cover | contain | fill */
+}
+
+
+/* ===================== */
+/* 3. FAVICON (Quick Recap) */
+/* ===================== */
+
+/* Favicon is added in HTML <head>
+   Example:
+   <link rel="icon" href="favicon.ico" type="image/x-icon">
+*/
+
+/* Optional styling for logo icon inside page */
+.logo-icon {
+    width: 32px;
+    height: 32px;
+}

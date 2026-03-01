@@ -1,0 +1,23 @@
+/* Element selector */
+p {
+    color: blue;
+    font-size: 16px;
+}
+
+/* Class selector */
+.box {
+    border: 2px solid black;
+    padding: 10px;
+}
+
+/* ID selector */
+#main {
+    background-color: lightgray;
+    padding: 20px;
+}
+
+/* Grouping selector */
+h1, h2, p {
+    font-family: Arial, sans-serif;
+    color: darkgreen;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Float & Clear Example</title>
+    <link rel="stylesheet" href="float-and-clear.css">
+</head>
+<body>
+
+    <h1>1️⃣ Two Column Layout using Float</h1>
+
+    <div class="container clearfix">
+        <div class="sidebar">
+            <h3>Sidebar</h3>
+            <p>This is the sidebar content.</p>
+        </div>
+
+        <div class="content">
+            <h3>Main Content</h3>
+            <p>This is the main content area using float layout.</p>
+        </div>
+    </div>
+
+    <hr>
+
+    <h1>2️⃣ Clear Property Example</h1>
+
+    <div class="sidebar">Floating Left</div>
+    <div class="content">Floating Right</div>
+
+    <!-- Clearing floats -->
+    <div class="clear"></div>
+
+    <p>This paragraph appears below the floated elements because of clear: both.</p>
+
+    <hr>
+
+    <h1>3️⃣ Clearfix Technique</h1>
+
+    <div class="box-container clearfix">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+    </div>
+
+</body>
+</html>

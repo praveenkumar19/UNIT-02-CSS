@@ -1,0 +1,70 @@
+/* ===================== */
+/* 1. BORDER-RADIUS */
+/* ===================== */
+
+/* Simple rounded corners */
+.rounded {
+    width: 200px;
+    height: 100px;
+    background: lightblue;
+    border-radius: 15px;
+}
+
+/* Circle */
+.circle {
+    width: 150px;
+    height: 150px;
+    background: orange;
+    border-radius: 50%;
+}
+
+/* Different radius for each corner */
+.custom-radius {
+    border-radius: 10px 20px 30px 40px;
+}
+
+
+/* ===================== */
+/* 2. BOX-SHADOW */
+/* ===================== */
+
+.shadow-box {
+    width: 200px;
+    height: 100px;
+    background: white;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    /* horizontal vertical blur color */
+}
+
+/* Inset shadow */
+.inset-shadow {
+    box-shadow: inset 3px 3px 10px rgba(0, 0, 0, 0.4);
+}
+
+
+/* ===================== */
+/* 3. OUTLINE EFFECTS */
+/* ===================== */
+
+.outline-box {
+    outline: 3px dashed red;
+    outline-offset: 5px;   /* space between border and outline */
+}
+
+
+/* ===================== */
+/* 4. OPACITY */
+/* ===================== */
+
+.opacity-low {
+    opacity: 0.5;   /* 50% transparent */
+}
+
+.opacity-hover {
+    opacity: 0.7;
+    transition: 0.3s ease;
+}
+
+.opacity-hover:hover {
+    opacity: 1;
+}

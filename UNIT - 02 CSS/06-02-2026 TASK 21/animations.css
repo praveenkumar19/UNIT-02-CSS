@@ -1,0 +1,66 @@
+/* ===================== */
+/* 1. @KEYFRAMES */
+/* ===================== */
+
+/* Simple Color Change Animation */
+@keyframes colorChange {
+    0%   { background: red; }
+    50%  { background: yellow; }
+    100% { background: green; }
+}
+
+
+/* ===================== */
+/* 2. ANIMATION PROPERTIES */
+/* ===================== */
+
+.animated-box {
+    width: 150px;
+    height: 150px;
+    animation-name: colorChange;
+    animation-duration: 3s;
+    animation-timing-function: ease-in-out;  /* linear | ease | ease-in | ease-out */
+    animation-delay: 1s;
+    animation-iteration-count: infinite;     /* number | infinite */
+    animation-direction: alternate;          /* normal | reverse | alternate */
+}
+
+
+/* Shorthand */
+.shorthand-animation {
+    width: 100px;
+    height: 100px;
+    background: blue;
+    animation: moveBox 2s ease-in-out 0s infinite alternate;
+}
+
+
+/* ===================== */
+/* 3. SIMPLE ANIMATION EXERCISES */
+/* ===================== */
+
+/* Move Animation */
+@keyframes moveBox {
+    from { transform: translateX(0); }
+    to   { transform: translateX(200px); }
+}
+
+/* Fade In */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+.fade {
+    animation: fadeIn 2s ease-in forwards;
+}
+
+/* Bounce Effect */
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-50px); }
+}
+
+.bounce {
+    animation: bounce 1s infinite;
+}

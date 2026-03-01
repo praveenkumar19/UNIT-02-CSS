@@ -1,0 +1,60 @@
+/* ===================== */
+/* 1. FLOAT IN LAYOUT */
+/* ===================== */
+
+/* Two Column Layout using Float */
+
+.container {
+    width: 100%;
+}
+
+.sidebar {
+    float: left;
+    width: 30%;
+    background-color: lightgray;
+    padding: 20px;
+}
+
+.content {
+    float: right;
+    width: 70%;
+    background-color: lightblue;
+    padding: 20px;
+}
+
+
+/* ===================== */
+/* 2. CLEAR PROPERTY */
+/* ===================== */
+
+/* Clears floating elements */
+.clear {
+    clear: both;
+}
+
+
+/* ===================== */
+/* 3. CLEARFIX TECHNIQUE */
+/* ===================== */
+
+/* Modern Clearfix */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+
+/* Example Box Layout with Clearfix */
+.box-container {
+    border: 2px solid black;
+    padding: 10px;
+}
+
+.box {
+    float: left;
+    width: 45%;
+    margin: 2.5%;
+    background: orange;
+    padding: 20px;
+}

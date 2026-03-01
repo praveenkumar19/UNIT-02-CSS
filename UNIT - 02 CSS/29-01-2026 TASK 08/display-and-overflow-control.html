@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display & Overflow Example</title>
+    <link rel="stylesheet" href="display-and-overflow-control.css">
+</head>
+<body>
+
+    <h1>1️⃣ Display Types</h1>
+
+    <!-- Block -->
+    <div class="block">Block Element 1</div>
+    <div class="block">Block Element 2</div>
+
+    <br>
+
+    <!-- Inline -->
+    <span class="inline">Inline 1</span>
+    <span class="inline">Inline 2</span>
+    <span class="inline">Inline 3</span>
+
+    <br><br>
+
+    <!-- Inline-Block -->
+    <div class="inline-block">Box 1</div>
+    <div class="inline-block">Box 2</div>
+
+    <!-- Hidden -->
+    <div class="none">You cannot see me</div>
+
+    <hr>
+
+    <h1>2️⃣ Overflow Properties</h1>
+
+    <h3>Overflow: visible (default)</h3>
+    <div class="overflow-visible">
+        This is a long text that overflows outside the box.
+    </div>
+
+    <h3>Overflow: hidden</h3>
+    <div class="overflow-hidden">
+        This is a long text that will be hidden when it overflows.
+    </div>
+
+    <h3>Overflow: scroll</h3>
+    <div class="overflow-scroll">
+        This is a long text that will show scrollbars even if not needed.
+    </div>
+
+    <h3>Overflow: auto</h3>
+    <div class="overflow-auto">
+        This is a long text that will show scrollbars only if needed.
+    </div>
+
+    <h3>Overflow Control (X scroll, Y hidden)</h3>
+    <div class="overflow-control">
+        This is a very very very long line to demonstrate horizontal scrolling only.
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,64 @@
+/* ===================== */
+/* 1. GRID TEMPLATE AREAS */
+/* ===================== */
+
+.grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: 80px auto 60px;
+    grid-template-areas:
+        "header  header"
+        "sidebar content"
+        "footer  footer";
+    gap: 15px;
+}
+
+.header {
+    grid-area: header;
+    background: lightblue;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background: lightgray;
+}
+
+.content {
+    grid-area: content;
+    background: lightgreen;
+}
+
+.footer {
+    grid-area: footer;
+    background: orange;
+}
+
+
+/* ===================== */
+/* 2. AUTO-FIT */
+/* ===================== */
+
+.auto-fit-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+
+/* ===================== */
+/* 3. AUTO-FILL */
+/* ===================== */
+
+.auto-fill-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+
+/* Example Grid Items */
+.grid-item {
+    background: #ddd;
+    padding: 20px;
+    text-align: center;
+}

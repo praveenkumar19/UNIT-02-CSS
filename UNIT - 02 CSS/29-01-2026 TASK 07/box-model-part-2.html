@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display & Layout Example</title>
+    <link rel="stylesheet" href="box-model-part-2.css">
+</head>
+<body>
+
+    <h1>1️⃣ Box Sizing Example</h1>
+
+    <div class="box-default">
+        content-box (width does NOT include padding & border)
+    </div>
+
+    <br>
+
+    <div class="box-border">
+        border-box (width includes padding & border)
+    </div>
+
+    <hr>
+
+    <h1>2️⃣ Display Types</h1>
+
+    <!-- Block -->
+    <div class="block">Block Element</div>
+
+    <!-- Inline -->
+    <span class="inline">Inline 1</span>
+    <span class="inline">Inline 2</span>
+
+    <br><br>
+
+    <!-- Inline Block -->
+    <div class="inline-block">Inline-Block 1</div>
+    <div class="inline-block">Inline-Block 2</div>
+
+    <!-- Hidden -->
+    <div class="hidden">You cannot see me (display: none)</div>
+
+    <hr>
+
+    <h2>Flex Example</h2>
+    <div class="flex-container">
+        <div style="background: pink; padding: 20px;">Box 1</div>
+        <div style="background: lightgray; padding: 20px;">Box 2</div>
+        <div style="background: lightcoral; padding: 20px;">Box 3</div>
+    </div>
+
+    <h2>Grid Example</h2>
+    <div class="grid-container">
+        <div style="background: lightblue; padding: 20px;">1</div>
+        <div style="background: lightgreen; padding: 20px;">2</div>
+        <div style="background: lightpink; padding: 20px;">3</div>
+    </div>
+
+    <hr>
+
+    <h1>3️⃣ Layout Exercises</h1>
+
+    <!-- Center Box -->
+    <div class="center-box" style="background: yellow; padding: 20px;">
+        Centered Box
+    </div>
+
+    <br>
+
+    <!-- Card Layout -->
+    <div class="card">
+        <h3>Simple Card</h3>
+        <p>This is a card layout using padding, border, radius and shadow.</p>
+    </div>
+
+    <br>
+
+    <!-- Navbar Layout -->
+    <div class="navbar">
+        <div>Logo</div>
+        <div>Home | About | Contact</div>
+    </div>
+
+    <br>
+
+    <!-- Two Column Layout -->
+    <div class="two-column">
+        <div class="sidebar">
+            <h3>Sidebar</h3>
+            <p>Menu items here</p>
+        </div>
+        <div class="content">
+            <h3>Main Content</h3>
+            <p>This is the main content area.</p>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Units Example</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Linking External CSS -->
+    <link rel="stylesheet" href="units-measurements.css">
+</head>
+<body>
+
+    <h1>CSS Units Demonstration</h1>
+
+    <!-- PX -->
+    <h2>1. PX (Fixed Size)</h2>
+    <div class="px-box">
+        200px × 100px Box
+    </div>
+
+    <br>
+
+    <!-- Percentage -->
+    <h2>2. Percentage (%)</h2>
+    <div style="width: 80%; border: 1px solid black; padding: 10px;">
+        Parent (80% width)
+        <div class="percent-box">
+            50% of Parent
+        </div>
+    </div>
+
+    <br>
+
+    <!-- EM -->
+    <h2>3. EM (Relative to Parent)</h2>
+    <div class="parent">
+        Parent font-size: 20px
+        <p class="em-text">This text is 1.5em (30px)</p>
+    </div>
+
+    <br>
+
+    <!-- REM -->
+    <h2>4. REM (Relative to Root)</h2>
+    <p class="rem-text">This text is 2rem (32px)</p>
+
+    <br>
+
+    <!-- VW -->
+    <h2>5. VW (Viewport Width)</h2>
+    <div class="vw-box">
+        50vw Width Box
+    </div>
+
+    <br>
+
+    <!-- VH -->
+    <h2>6. VH (Viewport Height)</h2>
+    <div class="full-screen">
+        Full Screen Height Section (100vh)
+    </div>
+
+    <br>
+
+    <!-- CALC -->
+    <h2>7. CALC()</h2>
+    <div class="calc-box">
+        Width: 100% - 40px <br>
+        Height: 100vh - 100px
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+/* ===================== */
+/* 1. PX (Fixed size) */
+/* ===================== */
+
+.px-box {
+    width: 200px;
+    height: 100px;
+    font-size: 16px;
+    background: lightblue;
+}
+
+
+/* ===================== */
+/* 2. PERCENT (%) */
+/* ===================== */
+
+.percent-box {
+    width: 50%;        /* 50% of parent width */
+    height: 50%;
+    background: lightgreen;
+}
+
+
+/* ===================== */
+/* 3. EM (Relative to parent font-size) */
+/* ===================== */
+
+.parent {
+    font-size: 20px;
+}
+
+.em-text {
+    font-size: 1.5em;   /* 1.5 × 20px = 30px */
+}
+
+
+/* ===================== */
+/* 4. REM (Relative to root font-size) */
+/* ===================== */
+
+html {
+    font-size: 16px;
+}
+
+.rem-text {
+    font-size: 2rem;    /* 2 × 16px = 32px */
+}
+
+
+/* ===================== */
+/* 5. VW (Viewport Width) */
+/* ===================== */
+
+.vw-box {
+    width: 50vw;        /* 50% of screen width */
+    height: 20vh;
+    background: orange;
+}
+
+
+/* ===================== */
+/* 6. VH (Viewport Height) */
+/* ===================== */
+
+.full-screen {
+    height: 100vh;      /* full screen height */
+    background: lightcoral;
+}
+
+
+/* ===================== */
+/* 7. CALC() */
+/* ===================== */
+
+.calc-box {
+    width: calc(100% - 40px);  /* full width minus 40px */
+    height: calc(100vh - 100px);
+    margin: 20px;
+    background: lightgray;
+}

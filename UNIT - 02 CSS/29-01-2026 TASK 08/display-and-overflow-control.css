@@ -1,0 +1,75 @@
+/* ===================== */
+/* DISPLAY TYPES */
+/* ===================== */
+
+/* Block Element */
+.block {
+    display: block;
+    width: 200px;
+    background-color: lightblue;
+    margin: 10px 0;
+}
+
+/* Inline Element */
+.inline {
+    display: inline;
+    background-color: lightgreen;
+}
+
+/* Inline-Block Element */
+.inline-block {
+    display: inline-block;
+    width: 150px;
+    height: 50px;
+    background-color: orange;
+    text-align: center;
+    line-height: 50px;
+}
+
+/* Hide Element */
+.none {
+    display: none;
+}
+
+
+/* ===================== */
+/* OVERFLOW PROPERTIES */
+/* ===================== */
+
+.overflow-visible {
+    width: 150px;
+    height: 50px;
+    overflow: visible;   /* default */
+    border: 2px solid black;
+}
+
+.overflow-hidden {
+    width: 150px;
+    height: 50px;
+    overflow: hidden;
+    border: 2px solid black;
+}
+
+.overflow-scroll {
+    width: 150px;
+    height: 50px;
+    overflow: scroll;
+    border: 2px solid black;
+}
+
+.overflow-auto {
+    width: 150px;
+    height: 50px;
+    overflow: auto;
+    border: 2px solid black;
+}
+
+
+/* Control horizontal & vertical separately */
+.overflow-control {
+    width: 150px;
+    height: 50px;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    border: 2px solid red;
+}

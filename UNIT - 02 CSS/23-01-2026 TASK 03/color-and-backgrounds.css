@@ -1,0 +1,30 @@
+/* HEX Color */
+body {
+    color: #ffffff;                 /* HEX */
+    background-image: url("bg.jpg"); 
+    background-repeat: no-repeat;   /* repeat options */
+    background-attachment: fixed;   /* scroll | fixed | local */
+    background-size: cover;
+}
+
+/* RGB Color */
+.rgb-text {
+    color: rgb(255, 0, 0);          /* Red */
+}
+
+/* HSL Color */
+.hsl-text {
+    color: hsl(240, 100%, 50%);     /* Blue */
+}
+
+/* Linear Gradient */
+.linear-gradient {
+    height: 150px;
+    background: linear-gradient(to right, red, yellow);
+}
+
+/* Radial Gradient */
+.radial-gradient {
+    height: 150px;
+    background: radial-gradient(circle, green, blue);
+}

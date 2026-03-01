@@ -1,0 +1,97 @@
+/* ===================== */
+/* 1. TRANSITION PROPERTIES */
+/* ===================== */
+
+/* Basic Transition */
+.transition-box {
+    width: 150px;
+    height: 100px;
+    background: lightblue;
+    transition: all 0.4s ease;
+}
+
+.transition-box:hover {
+    background: orange;
+    transform: scale(1.1);
+}
+
+/* Transition Specific Property */
+.transition-color {
+    background: gray;
+    transition: background-color 0.5s linear;
+}
+
+.transition-color:hover {
+    background: green;
+}
+
+
+/* ===================== */
+/* 2. INTERACTIVE BUTTON */
+/* ===================== */
+
+.button {
+    padding: 10px 20px;
+    background: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.button:hover {
+    background: darkblue;
+    transform: translateY(-3px);
+}
+
+.button:active {
+    transform: translateY(1px);
+}
+
+
+/* ===================== */
+/* 3. CARD HOVER EFFECT */
+/* ===================== */
+
+.card {
+    width: 200px;
+    padding: 20px;
+    background: #f4f4f4;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    transform: translateY(-5px);
+}
+
+
+/* ===================== */
+/* 4. INPUT FOCUS EFFECT */
+/* ===================== */
+
+.input-field {
+    padding: 10px;
+    border: 2px solid gray;
+    transition: border-color 0.3s ease;
+}
+
+.input-field:focus {
+    border-color: blue;
+    outline: none;
+}
+
+
+/* ===================== */
+/* 5. IMAGE HOVER ZOOM */
+/* ===================== */
+
+.image {
+    width: 200px;
+    transition: transform 0.4s ease;
+}
+
+.image:hover {
+    transform: scale(1.2);
+}

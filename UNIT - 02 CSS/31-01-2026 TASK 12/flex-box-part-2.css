@@ -1,0 +1,85 @@
+/* ===================== */
+/* FLEX CONTAINER BASE */
+/* ===================== */
+
+.flex-container {
+    display: flex;
+    height: 200px;
+    background-color: lightgray;
+}
+
+
+/* ===================== */
+/* 1. ALIGN-ITEMS */
+/* ===================== */
+
+.align-start {
+    align-items: flex-start;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.align-end {
+    align-items: flex-end;
+}
+
+.align-stretch {
+    align-items: stretch;
+}
+
+.align-baseline {
+    align-items: baseline;
+}
+
+
+/* ===================== */
+/* 2. FLEX-WRAP */
+/* ===================== */
+
+.wrap {
+    flex-wrap: wrap;
+}
+
+.nowrap {
+    flex-wrap: nowrap;
+}
+
+.wrap-reverse {
+    flex-wrap: wrap-reverse;
+}
+
+
+/* ===================== */
+/* 3. GAP */
+/* ===================== */
+
+.with-gap {
+    gap: 20px;   /* space between flex items */
+}
+
+
+/* ===================== */
+/* 4. ORDER */
+/* ===================== */
+
+.item1 {
+    order: 3;
+}
+
+.item2 {
+    order: 1;
+}
+
+.item3 {
+    order: 2;
+}
+
+
+/* Example Flex Items */
+.flex-item {
+    width: 80px;
+    height: 80px;
+    background-color: orange;
+}

@@ -1,0 +1,57 @@
+/* ===================== */
+/* 1. MOBILE-FIRST BASE */
+/* ===================== */
+
+/* Default styles = Mobile (small screens first) */
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    padding: 15px;
+}
+
+.card {
+    background: lightgray;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* ===================== */
+/* 2. BREAKPOINTS */
+/* ===================== */
+
+/* Small Devices (Tablets ≥ 576px) */
+@media (min-width: 576px) {
+    .container {
+        max-width: 540px;
+        margin: auto;
+    }
+}
+
+/* Medium Devices (Tablets ≥ 768px) */
+@media (min-width: 768px) {
+    .card-wrapper {
+        display: flex;
+        gap: 20px;
+    }
+
+    .card {
+        flex: 1;
+    }
+}
+
+/* Large Devices (Desktops ≥ 992px) */
+@media (min-width: 992px) {
+    .container {
+        max-width: 960px;
+    }
+}
+
+/* Extra Large Devices (≥ 1200px) */
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1140px;
+    }
+}
